@@ -1,6 +1,6 @@
 def read_id_counts_from_file(file_name: str) -> dict[str, int]:
     ids: dict[str, int] = {}
-    with open("input.txt", "r") as fin:
+    with open(file_name, "r") as fin:
         for id in fin:
             id = id[:-1] # Remove the newline character
             if id not in ids:
